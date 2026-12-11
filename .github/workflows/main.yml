@@ -12,7 +12,7 @@ jobs:
         os: [ubuntu-latest, windows-latest]
 
     steps:
-      - name: Скачать код проекта
+      - name: Download project
         uses: actions/checkout@v4
 
       - name: Установить Python
@@ -20,5 +20,5 @@ jobs:
         with:
           python-version: "3.13"
 
-      - name: Запустить тесты
+      - name: Do tests
         run: python -m unittest discover -s tests -v
